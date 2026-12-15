@@ -1,5 +1,5 @@
 # VLAOrga
-Dashboard web application for Organization of the Vorlesungsassistenz Physik, TU Darmstadt (under development by Teamprojekt Softwareentwicklung 25/26, Team 19)
+Dashboard web application for Organization of the Vorlesungsassistenz Physik, TU Darmstadt (under development by Teamprojekt Softwareentwicklung 26/27, Team 018)
 
 ## Setup
 
